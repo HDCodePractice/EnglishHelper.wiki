@@ -7,4 +7,4 @@
 # Spelling Rules
 
 1. [[Present Progressive|Spelling-Rules-for-the-Present-Progressive]]
-1. [[Comparative and Superlative Forms of Adjectives|Spelling-Rules-for-the-Comparative-and-superlative-Forms-of-Adjectives]]
+1. [[Comparative and Superlative Forms of Adjectives|Spelling-Rules-for-the-Comparative-and-Superlative-Forms-of-Adjectives]]
