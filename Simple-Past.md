@@ -2,6 +2,7 @@
 
 ### 1.  We form the Past Simple of regular verbs by adding **-ed** to the verb:
 
+
 | **walk** → **walked** | **watch** → **watched** |
 | -| - |
 | **open** → **opened** | **ask** → **asked** |
@@ -9,19 +10,24 @@
 There are some exceptions:
 * verbs ending with -e:
 
-| + **-d**: | **live** → **lived** | **like** → **liked** |
-| -| - | - |
+| + **-d**: | 
+| -|
+| **live** → **lived** |
+| **like** → **liked** |
 
 * verbs ending with a consonant and -y:
 
-| **-y** → **-ied**:| **apply** → **applied** | **try** → **tried** |
-| -| - | - |
+| **-y** → **-ied**:| 
+| -|
+| **apply** → **applied** |
+| **try** → **tried** |
 
 * most verbs ending with one vowel and one consonant:
 
-| **-p** → **-pped**: | **stop** → **stopped** |
-| - | - |
-| | **plan** → **planned** |
+| **-p** → **-pped**: | 
+| - |
+| **stop** → **stopped** |
+| **plan** → **planned** |
 
 ### 2. The Past Simple form of many verbs is irregular:
 
@@ -41,8 +47,9 @@ We form questions with **did** and the infinitive (e.g. **watch**):
 
 ### 4. The Past Simple of be is like this:
 
-| I/he/she/it | **was/wasn't** | very good. |
+| | | |
 | - | - | - |
+| I/he/she/it | **was/wasn't** | very good. |
 | You/we/they | **were/weren't** | very good. |
 | | | |
 | **Was** | I/he/she/it | very good? |
