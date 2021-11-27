@@ -1,0 +1,1 @@
+Wiki of [`EnglishHelper`](https://github.com/HDCodePractice/EnglishHelper) © Copyright 2020-2021 – Licensed by [Creative Commons](https://creativecommons.org/licenses/by/3.0/)
