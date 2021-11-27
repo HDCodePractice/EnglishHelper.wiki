@@ -59,5 +59,6 @@ I **lived** in Rome **for two years**. Then I went to work in Japan.
 
 ### Other source
 
-[English Page - Simple Past](https://www.englishpage.com/verbpage/simplepast.html)
-[English Grammar Database - Past Simple](https://maken.wikiwijs.nl/148917/English_Grammar_Database#!page-5466091)
+* [English Page - Simple Past](https://www.englishpage.com/verbpage/simplepast.html)
+* [English Grammar Database - Past Simple](https://maken.wikiwijs.nl/148917/English_Grammar_Database#!page-5466091)
+
