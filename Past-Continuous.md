@@ -13,7 +13,7 @@
 
 |QUESTIONS|||
 |-|-|-|
-|**Was**|/he/she/it|**waiting?**|
+|**Was**|I/he/she/it|**waiting?**|
 |**Were**|you/we/they|**waiting?**|
 
 ### 2. Look at this example:
