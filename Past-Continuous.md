@@ -9,7 +9,7 @@
 |NEGATIVE|||
 |-|-|-|
 |I/he/she/it|**was not/wasn't**|**waiting.**|
-|You/we/they|**were not/weren't y**|**waiting.**|
+|You/we/they|**were not/weren't**|**waiting.**|
 
 |QUESTIONS|||
 |-|-|-|
