@@ -26,7 +26,7 @@ Exception:
                 
 ### 4.If the adjective ends in a consonant-vowel-consonant combination(CVC),double the final consonant before adding -er or -est.                
 
-|CVC|
+|CVC|||
 |-|-|-|
 |↓↓↓|
 |big|bigger|biggest|
