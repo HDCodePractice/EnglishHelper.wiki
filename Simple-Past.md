@@ -1,7 +1,13 @@
 # Past Simple (**I walked, she rang**)
 
-### 1.  We form the Past Simple of regular verbs by adding **-ed** to the verb:
+|Type of Sentence|Pattern|Examples|
+|-|-|-|
+|**Positive**|base verb + -ed|• I **talked** to my friends for hours yesterday.<br>• They **worked** until 7:00 pm last night.<br>• She **tried** to help me two weeks ago.<br>• My coworkers **completed** the project.|
+|**Negative**|did not / didn't + base verb|• He **did not study** French at school.<br>• My classmates **didn't like** my speech.|
+|**Question**|did + subject + base verb|• **Did** you **call** me last night?<br>• **Did** she **go** on a trip last year?|
+|**Wh- Question**|Wh- word + did + subject + base verb|• When **did** you **leave**?<br>• How **did** they **know** about the test?|
 
+### 1.  We form the Past Simple of regular verbs by adding **-ed** to the verb:
 
 | **walk** → **walked** | **watch** → **watched** |
 | -| - |
@@ -47,11 +53,11 @@ We form questions with **did** and the infinitive (e.g. **watch**):
 
 ### 4. The Past Simple of be is like this:
 
-| | | |
+|Positive/Negative| | |
 | - | - | - |
 | I/he/she/it | **was/wasn't** | very good. |
 | You/we/they | **were/weren't** | very good. |
-| | | |
+|Question| | |
 | **Was** | I/he/she/it | very good? |
 | **Were** | you/we/they | very good? |
 
