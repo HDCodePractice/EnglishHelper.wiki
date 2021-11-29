@@ -70,6 +70,22 @@ Chris **phoned** me **yesterday**. He **wanted** to discuss something with me.
 
 I **lived** in Rome **for two years**. Then I went to work in Japan.
 
+### 7. Pronunciation of ED
+
+Words that end in a vowel sound use /d/ pronunciation for ED.
+
+|/id/||/t/||/d/||
+|-|-|-|-|-|-|
+|T|wanted|P|helped|L|called|
+|D|needed|K|looked|N|cleaned|
+|||F|sniffed|R|offered|
+|||GH|laughed|G|damage|
+|||SH|washed|V|loved|
+|||CH|washed|S|used|
+|||SS|kissed|Z|amazed|
+|||C|danced|B|rubbed|
+|||X|fixed|M|claimed|
+
 ### Other source
 
 * [English Page - Simple Past](https://www.englishpage.com/verbpage/simplepast.html)
