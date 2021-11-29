@@ -43,4 +43,4 @@ We can only use **when** (not ~~while~~ ) before the Past Simple:
 ### Other source
 
 * [English Page - Past Continuous](https://www.englishpage.com/verbpage/pastcontinuous.html)
-* [English Grammar Database - Past Continuous](https://maken.wikiwijs.nl/148917/English_Grammar_Database#!page-5466102)
+* [Ginger - Past Continuous](https://www.gingersoftware.com/content/grammar-rules/verbs/the-past-progressive-tense/)
