@@ -91,5 +91,5 @@ Words that end in a vowel sound use /d/ pronunciation for ED.
 * [Wikipedia List English irregular verbs](https://en.wikipedia.org/wiki/List_of_English_irregular_verbs)
 * [Ginger List English irregular verbs](https://www.gingersoftware.com/content/grammar-rules/verbs/list-of-irregular-verbs/)
 * [English Page - Simple Past](https://www.englishpage.com/verbpage/simplepast.html)
-* [English Grammar Database - Past Simple](https://maken.wikiwijs.nl/148917/English_Grammar_Database#!page-5466091)
+* [Ginger - Past Simple](https://www.gingersoftware.com/content/grammar-rules/verbs/the-past-simple-tense/)
 
