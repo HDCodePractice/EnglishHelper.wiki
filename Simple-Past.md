@@ -88,6 +88,7 @@ Words that end in a vowel sound use /d/ pronunciation for ED.
 
 ### Other source
 
+* [List English irregular verbs](https://en.wikipedia.org/wiki/List_of_English_irregular_verbs)
 * [English Page - Simple Past](https://www.englishpage.com/verbpage/simplepast.html)
 * [English Grammar Database - Past Simple](https://maken.wikiwijs.nl/148917/English_Grammar_Database#!page-5466091)
 
