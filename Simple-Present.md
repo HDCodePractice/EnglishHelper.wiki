@@ -37,7 +37,7 @@ But there are some exceptions:
 * But we add -**s** to verbs that end with -**ay**, -**ey**, -**oy** or -**uy**:
 
 |pay → pays|play → plays|buy → buys｜
-｜-|-|-|
+|-|-|-|
 
 ### 3. We use the Present Simple for facts:
 
