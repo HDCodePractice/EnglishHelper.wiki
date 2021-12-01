@@ -11,14 +11,14 @@
 |Negative|||
 |-|-|-|
 |I|**am not/'m not**||
-|You/We/They|are not/'re not/aren't|**working** now.|
-|He/She/It|is not/'snot/isn't||
+|You/We/They|**are not/'re not/aren't**|**working** now.|
+|He/She/It|**is not/'snot/isn't**||
 
 |Questions||||
 |-|-|-|-|
-|Where|am|I||
-|Where|are|you/we/they|**working** now?|
-|Where|Is|he/she/it||
+|Where|**am**|I||
+|Where|**are**|you/we/they|**working** now?|
+|Where|**Is**|he/she/it||
 
 ### 2. To make the -**ing** form, we add -**ing**:
 
