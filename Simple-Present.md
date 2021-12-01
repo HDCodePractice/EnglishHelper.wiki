@@ -4,7 +4,7 @@
 
 |POSITIVE||
 |-|-|
-|I/You/WeThey|**start** at eight o'clock.|
+|I/You/We/They|**start** at eight o'clock.|
 |He/She/It|**starts** at eight o'clock.|
 
 |NEGATIVE|||
