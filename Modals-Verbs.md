@@ -1,4 +1,4 @@
-# Modals Verb
+# Modals Verbs
 
 Modals (also known as modal verbs) are words that come before the main verb.
 
