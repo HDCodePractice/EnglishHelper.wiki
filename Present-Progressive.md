@@ -1,6 +1,6 @@
-# Present Continuous(I'm working)
+# Present Progressive(I'm working)
 
-### 1. We form the Present Continuous in this way:
+### 1. We form the Present Progressive in this way:
 
 |Positive|||
 |-|-|-|
