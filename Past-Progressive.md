@@ -1,5 +1,5 @@
 
-### 1.We form the Past Continuous in this way:
+### 1.We form the Past Progressive in this way:
 
 |POSITIVE|||
 |-|-|-|
@@ -24,7 +24,7 @@ B: I **was driving** home from work.
 
 I **was living** in Japan in 1991. (I lived there from 1990 to 1993.)
 
-We use the Past Continuous for an action or situation that was in progress at a particular time in the past (e.g. **at 7 p.m., in 1991**).
+We use the Past Progressive for an action or situation that was in progress at a particular time in the past (e.g. **at 7 p.m., in 1991**).
 
 ### 3. Now look at this:
 
@@ -43,4 +43,4 @@ We can only use **when** (not ~~while~~ ) before the Past Simple:
 ### Other source
 
 * [English Page - Past Continuous](https://www.englishpage.com/verbpage/pastcontinuous.html)
-* [Ginger - Past Continuous](https://www.gingersoftware.com/content/grammar-rules/verbs/the-past-progressive-tense/)
+* [Ginger - Past Progressive](https://www.gingersoftware.com/content/grammar-rules/verbs/the-past-progressive-tense/)
