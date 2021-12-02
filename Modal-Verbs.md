@@ -8,7 +8,19 @@ Modals (also known as modal verbs) are words that come before the main verb.
 * possibility (**may/might**)
 * **will/would**
 
-### Ability/Lack of Ability
+**modal + base verb** 
+
+Modals are always followed by a base verb.A base verb is a verb with no ending(-s, -ed, -ing, etc.) added to it.
+
+### Can, Could, Be Able To
+
+|||
+|-|-|
+|Ability/Lack of Ability|can/be able to|
+|Possibility/Impossibility|can|
+|Ask Permission/Give Permission|can|
+
+#### Ability/Lack of Ability
 
 * Present
 
