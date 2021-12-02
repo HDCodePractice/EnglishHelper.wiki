@@ -80,6 +80,16 @@ Modals are always followed by a base verb.A base verb is a verb with no ending(-
 |Polite Suggestion|might+base verb|
 
 
+### Shall, Should, Ought to
+
+|||
+|-|-|
+|To Offer of Assistance or Polite Suggestion|Shall+subject+base verb|
+|To Offer of Assistance or Polite Suggestion|Should+subject+base verb|
+|A Prediction or Expectation that Something Will Happen|should/shouldn’t+base verb|
+|To Give Advice|should/ought to+base verb|
+|To Give Advice (about something you think wrong or unacceptable)|should+base verb|
+
 ### Other Source
 
 [Ginger Modal Verbs](https://www.gingersoftware.com/content/grammar-rules/verbs/modal-verbs/)
