@@ -90,6 +90,18 @@ Modals are always followed by a base verb.A base verb is a verb with no ending(-
 |To Give Advice|should/ought to+base verb|
 |To Give Advice (about something you think wrong or unacceptable)|should+base verb|
 
+### Must, Have to, Need to, Don’t have to, Needn’t
+
+||||
+|-|-|-|
+|Necessity or Requirement|Present and Future|must/have to/need to+base verb|
+||Past|had to/needed to+base verb|
+|Almost 100% Certain||must+base verb|
+|To Persuade||must/have to+base verb|
+|Prohibited or Forbidden||must not/mustn’t+base verb|
+|Lack of Necessity||don’t/doesn’t/didn’t+have to+base verb|
+|||needn’t+base verb|
+
 ### Other Source
 
-[Ginger Modal Verbs](https://www.gingersoftware.com/content/grammar-rules/verbs/modal-verbs/)
+* [Ginger Modal Verbs](https://www.gingersoftware.com/content/grammar-rules/verbs/modal-verbs/)
