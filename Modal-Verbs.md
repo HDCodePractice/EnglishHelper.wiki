@@ -16,22 +16,32 @@ can/be able to  + base verb
 
 |Positive|||
 |-|-|-|
-|Subject|**can**|**play** tennis.|
-|Subject|**am/is/are able to**|**help** you.|
+|I/You/We/They/He/She/It|**can**|**play** tennis.|
+|I|**am able to**|**help** you.|
+|He/She/It|**is able to**|**help** you.|
+|You/We/They|**are able to**|**help** you.|
 
 |Negative|||
 |-|-|-|
-|Subject|**can't**|**play** tennis.|
-|Subject|**am not/isn't/aren't able to**|**help** you.|
+|I/You/We/They/He/She/It|**can't**|**play** tennis.|
+|I|**am not able to**|**help** you.|
+|He/She/It|**isn't able to**|**help** you.|
+|You/We/They|**aren't able to**|**help** you.|
 
 |Question|||
 |-|-|-|
-|**Can**|subject|**play** tennis.|Yes,I **can**./No,I can't.|
-|**Am/Is/Are** subject |**able to**|**write**.|Yes,I am./No,I'm not.|
+|**Can**|I/you/we/they/he/she/it|**play** tennis.|Yes,I **can**./No,I can't.|
+|**Am** I|**able to**|**write**.|Yes,I am./No,I'm not.|
+|**Is** he/she/it |**able to**|**write**.|Yes,I am./No,I'm not.|
+|**Are** you/we/they |**able to**|**write**.|Yes,I am./No,I'm not.|
 
 * Future
 
-|will be able to|
+| | | |
+|-|-|-|
+|I/You/We/They/He/She/It|**will be able to**|**help** you.|
+|I/You/We/They/He/She/It|**will not/won't be able to**|**help** you.|
+|**Will**|I/you/we/they/he/she/it **be able to**|**help** you?|
 
 ### Other Source
 
