@@ -12,7 +12,10 @@ Modals (also known as modal verbs) are words that come before the main verb.
 
 * Present
 
-can/be able to  + base verb
+| | |
+|-|-|
+|can/can't|base verb|
+|be/not be able to|base verb|
 
 |Positive|||
 |-|-|-|
@@ -42,6 +45,17 @@ can/be able to  + base verb
 |I/You/We/They/He/She/It|**will be able to**|**help** you.|
 |I/You/We/They/He/She/It|**will not/won't be able to**|**help** you.|
 |**Will**|I/you/we/they/he/she/it **be able to**|**help** you?|
+
+* Past
+
+||||
+|-|-|-|
+|could/couldn't|base verb|
+|was/were|able to|base verb|
+|was/were|able to|base verb|
+|wasn’t/weren’t|able to|base verb|
+|hasn’t/haven’t|able to|base verb|
+
 
 ### Other Source
 
