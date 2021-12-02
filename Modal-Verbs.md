@@ -69,6 +69,15 @@ Modals are always followed by a base verb.A base verb is a verb with no ending(-
 |hasn’t/haven’t|able to|base verb|
 
 
+### May, Might
+
+|Formal Permission/Formal Prohibition|may/may not+base verb|
+|Polite Request|May+subject+base verb|
+|Possibility/Negative Possibility|may/might+base verb|
+|To Make a Suggestion|may as well/might as well+base verb|
+|Polite Suggestion|might+base verb|
+
+
 ### Other Source
 
 [Ginger Modal Verbs](https://www.gingersoftware.com/content/grammar-rules/verbs/modal-verbs/)
