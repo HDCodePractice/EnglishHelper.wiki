@@ -102,6 +102,14 @@ Modals are always followed by a base verb.A base verb is a verb with no ending(-
 |Lack of Necessity||don’t/doesn’t/didn’t+have to+base verb|
 |||needn’t+base verb|
 
+### Will / Would
+
+|||
+|-|-|
+||will / won’t + base verb|
+|Polite Request or Statement|Will/Would + base verb|
+|Habitual Past Action|Would/Wouldn’t+base verb|
+
 ### Other Source
 
 * [Ginger Modal Verbs](https://www.gingersoftware.com/content/grammar-rules/verbs/modal-verbs/)
