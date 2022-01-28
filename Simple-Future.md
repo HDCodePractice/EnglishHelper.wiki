@@ -8,7 +8,31 @@
 |**Example** Negative|No, I **will not be** ready to go at 5:00.|They **are not going to go** to the party because they have school tomorrow.|We **are not leaving** until we get an answer.|
 |**Example** Question|**Will** you **call** me later?|**Is** she **going to read** that entire book tonight?|**Are** they **coming** over for dinner on Friday?|
 
+## Future tense
 
+* I'm going to ~
+
+I'm going to write this down.
+
+* I've decide to ~
+
+I've decide to buy a new computer.
+
+* I intend to ~
+
+I intend to move to Seoul.
+
+* I'm planning to ~
+
+I'm planning on getting a part-time job.
+
+* I'm thinking of ~
+
+I'm thinking of learning Japanese.
+
+* I'm might ~ (maybe, the verb is always base)
+
+I might go fishing.
 
 ### Other Source
 
