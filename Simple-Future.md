@@ -30,7 +30,7 @@ I'm planning on getting a part-time job.
 
 I'm thinking of learning Japanese.
 
-* I'm might ~ (maybe, the verb is always base)
+* I might ~ (maybe, the verb is always base)
 
 I might go fishing.
 
