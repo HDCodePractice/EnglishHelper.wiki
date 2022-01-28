@@ -10,7 +10,7 @@
 
 ## Future tense
 
-* I'm going to ~
+* I'm going to ~ / Are you going to ~
 
 I'm going to write this down.
 
@@ -22,17 +22,18 @@ I've decide to buy a new computer.
 
 I intend to move to Seoul.
 
-* I'm planning to ~
+* I'm planning to ~ / Do you think you will ~ / Are you planning to ~
 
 I'm planning on getting a part-time job.
 
-* I'm thinking of ~
+* I'm thinking of ~ / Do you think you will ~
 
 I'm thinking of learning Japanese.
 
 * I might ~ (maybe, the verb is always base)
 
 I might go fishing.
+
 
 ### Other Source
 
