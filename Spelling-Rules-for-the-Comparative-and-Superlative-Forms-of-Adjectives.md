@@ -37,3 +37,27 @@ However, do not double the consonant in words ending in -w or -y.
 |slow|slower|slowest|
 |-|-|-|
 |coy|coyer|coyest|
+
+### 5. Two-syllable and more
+
+|comparative | superlative|
+|-|-|
+|more +|the most +|
+
+### 6. example
+
+* comparative
+
+A car is more expensive than a bike.
+
+
+
+* superlative
+
+The Plan is the most expensive 
+
+### 7. exception
+
+||comparative | superlative|
+|good | better | the best|
+|bad | worse | the worst|
