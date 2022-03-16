@@ -30,6 +30,7 @@ Exception:
 |-|-|-|
 |↓↓↓|
 |big|bigger|biggest|
+|hot|hotter|hottest|
 
 However, do not double the consonant in words ending in -w or -y.                
 
