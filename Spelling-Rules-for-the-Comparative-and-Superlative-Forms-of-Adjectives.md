@@ -48,9 +48,19 @@ However, do not double the consonant in words ending in -w or -y.
 
 ||comparative | superlative|
 |-|-|-|
-|good | better | the best|
 |bad | worse | the worst|
+|badly | worse | the worst|
+|far/(distance) |farther|the farthest|
+|far/(extent) |further |the furthest|
 |fun| more fun| most fun|
+|good | better | the best|
+|ill| worse|the worst|
+|late| later|the latest/last|
+|less| lesser|the least|
+|little/(amount)| less|the least|
+|many| more| the most|
+|much| more| the most|
+|well| better|the best|
 
 ### 6. example
 
