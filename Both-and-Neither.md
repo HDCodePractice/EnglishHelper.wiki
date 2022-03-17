@@ -22,3 +22,7 @@ John and Claire **both live** in New York.
 
 **Neither Tom nor I** went to the party.
 **Neither computer** works.
+
+#### Other Source
+
+[Both - Either - Neither](https://www.grammar.cl/english/both-either-neither.htm)
