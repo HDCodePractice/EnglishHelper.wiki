@@ -25,4 +25,4 @@ John and Claire **both live** in New York.
 
 #### Other Source
 
-[Both - Either - Neither](https://www.grammar.cl/english/both-either-neither.htm)
+* [Both - Either - Neither](https://www.grammar.cl/english/both-either-neither.htm)
