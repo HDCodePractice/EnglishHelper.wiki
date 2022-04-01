@@ -1,6 +1,8 @@
 
 ### Gerund
 
+verb + -ing
+
 after preposition
 
 * consider
@@ -36,3 +38,7 @@ After these verbs we use verb-ing:
 * hate
 
 
+## 
+
+[Englishpage](https://www.englishpage.com/gerunds/part_1.htm)
+[GingerSoftware](https://www.gingersoftware.com/content/grammar-rules/verbs/gerunds-and-infinitives/)
