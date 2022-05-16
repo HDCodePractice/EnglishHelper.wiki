@@ -7,6 +7,7 @@ Modals (also known as modal verbs) are words that come before the main verb.
 * necessity (**must/have to/need to**)
 * possibility (**may/might**)
 * **will/would**
+* expectation (**be supposed to**)
 
 **modal + base verb** 
 
@@ -109,6 +110,20 @@ Modals are always followed by a base verb.A base verb is a verb with no ending(-
 ||will / won’t + base verb|
 |Polite Request or Statement|Will/Would + base verb|
 |Habitual Past Action|Would/Wouldn’t+base verb|
+
+### be supposed to
+
+* Present/Futures
+
+expectation.
+
+Class is supposed to begin at 10:00.
+
+* Past
+
+unfulfilled expectation.
+
+Class was supposed to begin at 10:00, but it didn't begin until 10:10.
 
 ### Other Source
 
