@@ -136,7 +136,7 @@ Class was supposed to begin at 10:00, but it didn't begin until 10:10.
 ||(3)less than 50% certainty|Where's John? He may be at the library.|He may have been at the library.|
 |might|(1)less than 50% certainty| -Where's John? He might be at the library.|He might have been at the library.|
 ||(2)polite request (rare)|Might I borrow your pen?||
-|should|(1)advisability|I should study tonight|I should haw studied last night, bur I didn't.|
+|should|(1)advisability|I should study tonight|I should have studied last night, but I didn't.|
 ||(2)90% certainty (expectation)|She should do well on the test. (future ends not prevent)|She should have done well on the test.|
 |ought to|(1)advisability|I ought to study tonight.|ought to have studied last night, but I didn't.|
 ||(2)90% certainty(expectation)|She ought to do well on the test. (future only, nor present)|She should have done well on the test.|
