@@ -138,7 +138,7 @@ Class was supposed to begin at 10:00, but it didn't begin until 10:10.
 ||(2)polite request (rare)|Might I borrow your pen?||
 |should|(1)advisability|I should study tonight|I should have studied last night, but I didn't.|
 ||(2)90% certainty (expectation)|She should do well on the test. (future ends not prevent)|She should have done well on the test.|
-|ought to|(1)advisability|I ought to study tonight.|ought to have studied last night, but I didn't.|
+|ought to|(1)advisability|I ought to study tonight.|I ought to have studied last night, but I didn't.|
 ||(2)90% certainty(expectation)|She ought to do well on the test. (future only, nor present)|She should have done well on the test.|
 |had better|advisability with threat of bad result|You had better be on time, or we will leave without you.|(past form uncommon)|
 |be supposed to|(1)expectation|Class is supposed to begin at 10:00.||
